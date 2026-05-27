@@ -99,13 +99,12 @@ Output to Matched / Not Matched Folders
 
 ## 📁 Output Structure
 
-RESULT/
-├── SRN RENAMED/
-│ ├── matched/
-│ │ └── renamed files (validated SRNs)
-│ └── not matched/
-│ └── files requiring manual review
-
+- RESULT/
+  - SRN RENAMED/
+    - matched/
+      - renamed files (validated SRNs)
+    - not matched/
+      - files requiring manual review
 
 ---
 
