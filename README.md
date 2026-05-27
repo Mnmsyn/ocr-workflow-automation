@@ -73,7 +73,7 @@ Extracts key fields using regex:
 - shutil
 
 ---
-
+```text
 ## 📂 Project Workflow
 Excel File
 ↓
@@ -94,7 +94,7 @@ Fuzzy Validation (Supplier Name)
 Rename & Sort Files
 ↓
 Output to Matched / Not Matched Folders
-
+```
 ---
 
 ## 📁 Output Structure
