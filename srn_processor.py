@@ -11,9 +11,9 @@ from tqdm import tqdm
 
 def read_excel():
     #reads excel
-    sheets = pd.read_excel("Copy of 07.SRN Oct'25-NSKG(1).xlsx",sheet_name=["SRN BF", "SRN Current Month"], parse_dates=["Date"])
-    df1 = sheets["SRN BF"]
-    df2 = sheets["SRN Current Month"]
+    sheets = pd.read_excel("excel_file.xlsx",sheet_name=["SHEET 1", "SHEET 2"], parse_dates=["Date"])
+    df1 = sheets["SHEET 1"]
+    df2 = sheets["SHEET 2"]
     #cleans excel columns of trailing/leading spaces and remove case sensitivity
     df1.columns = df1.columns.str.strip().str.lower()
     df2.columns = df2.columns.str.strip().str.lower()
@@ -45,9 +45,9 @@ def selector(key):
     branch_not_found = 0
     return_id_not_found = 0
 
-    all_pdfs = (r"C:\Users\Yogan\coding\Function_1\2025\10\01")
+    all_pdfs = (r"path/to/input_folder")
     all_pdf = Path(all_pdfs)
-    all_pdf_in_cfs = (r"C:\Users\Yogan\coding\Function_1\2025\10\03")
+    all_pdf_in_cfs = (r"path/to/input_folder")
     all_pdf_in_cf = Path(all_pdf_in_cfs)
 
     if user_input == "1":
@@ -138,8 +138,8 @@ def match(key, return_id, branch, pdf, result, supplier_name):
 
 def renamer(key, matches, pdf, result, status):
     
-    matched_folder = (r"C:\Users\Yogan\coding\Function_1\RESULT\SRN RENAMED\matched")
-    not_matched_folder = (r"C:\Users\Yogan\coding\Function_1\RESULT\SRN RENAMED\not matched")
+    matched_folder = (r"path/to/output_folder")
+    not_matched_folder = (r"path/to/output_folder")
 
 
 
@@ -201,34 +201,9 @@ def cleaning_text(text):
     
 
     branch = {
-        "QUILL CITY MALL":"001",
-        "QUILLCITY MALL":"001",
-        "PARAGON POINT SHOPPING COMPLEX":"002",
-        "PARAGONPOINT SHOPPING COMPLEX":"002",
-        "3 DAMANSARA":"003",
-        "3DAMANSARA":"003",
-        "3.DAMANSARA":"003",
-        "BERJAYA TIMES SQUARE":"004",
-        "BERJAYATIMES SQUARE":"004",
-        "BE RJAYA TIMES SQUARE":"004",
-        "BERJAYA TIMES: SQUARE":"004",
-        "BERJAYA TIMES: SQUARE":"004",
-        "THE SUMMIT SUBANG USJ":"005",
-        "THESUMMIT SUBANG USJ":"005",
-        "THE SUMMIT SUBANG US":"005",
-        "AMCORP MALL":"006",
-        "AMCORPMALL":"006",
-        "THE RIVERCITY":"007",
-        "THERIVERCITY":"007",
-        "THE RIVERGITY":"007",
-        "THE AMERIN MALL":"008",
-        "THEAMERIN MALL": "008",
-        "THE AMERINYMALL":"008",
-        "1 SHAMERLIN MALL":"009",
-        "SHAMERLIN MALL":"009",
-        "1SHAMERLIN MALL":"009",
-        "HAMERLIN MALL":"009",
-        "I City":"010"
+        "BRANCH A":"001",
+        "BRANCH B":"002",
+        "PBRANCH C":"003",
     }
 
     branch_code = "Not Found"
